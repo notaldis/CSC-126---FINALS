@@ -1,0 +1,22 @@
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets / environment variables (never commit Roboflow API keys)
+.env
+*.key
+
+# Large raw archives & temporary runs
+*.zip
+runs/
+yolov8*.pt
+!models/best.pt

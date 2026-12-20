@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['Ball', 'Hoop', 'Player', 'Ref']
+
+roboflow:
+  workspace: aldisvaldehueza-gmail-com
+  project: basketball-players-fy4c2-rgvzl
+  version: 1
+  license: CC BY 4.0
+  url: https://app.roboflow.com/aldisvaldehueza-gmail-com/basketball-players-fy4c2-rgvzl/1

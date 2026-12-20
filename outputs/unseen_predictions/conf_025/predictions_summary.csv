@@ -1,0 +1,2 @@
+file,type,total_detections,Ball,Hoop,Player,Ref,avg_confidence,low_conf_flags,preprocess_ms,inference_ms,postprocess_ms,output_path
+test_image1.png,image,5,0,0,5,0,0.7658,1,28.63,767.83,21.48,CourtVision-CSC126\outputs\unseen_predictions\conf_025\pred_test_image1.jpg
